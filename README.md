@@ -18,7 +18,7 @@
 
 ## Hi, I'm Gabriel <img align="center" height="44" width="44" src="https://github.com/user-attachments/assets/53d1f274-a156-46de-85c0-fd537242f202" />
 
-Product Designer based in São Paulo. I combine **UI/UX** and **web development** to build digital experiences focused on performance, usability and brand identity, from the design system to the live landing page.
+Product Designer based in São Paulo. I combine **UI/UX** and **web development** to build digital experiences focused on performance, usability and brand identity, from the design system to the live plataforms and apps.
 
 ```txt
 → Now          Design Systems & web integrations
